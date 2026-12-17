@@ -36,4 +36,5 @@ overrides:
   seroval: ">=1.6.11"
   qs: ">=6.16.1"
   "unifont>undici": ">=8.12.2"
+  "@emnapi/runtime": "^1.11.3"
 

@@ -17,20 +17,20 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.4",
-    "@astrojs/react": "^6.0.5",
-    "@emdash-cms/cloudflare": "^1.5.0",
-    "@emdash-cms/plugin-forms": "^0.2.13",
-    "@emdash-cms/plugin-webhook-notifier": "^0.2.3",
-    "astro": "^7.4.5",
-    "emdash": "^1.5.0",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "@astrojs/cloudflare": "^14.4.11",
+    "@astrojs/react": "^7.1.10",
+    "@emdash-cms/cloudflare": "^1.8.0",
+    "@emdash-cms/plugin-forms": "^0.2.17",
+    "@emdash-cms/plugin-webhook-notifier": "^0.2.4",
+    "astro": "^7.5.2",
+    "emdash": "^1.8.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@cloudflare/workers-types": "^5.20261103.1",
     "lightningcss": "^1.33.0",
-    "wrangler": "^4.156.2"
+    "wrangler": "^4.175.0"
   }
 }
