@@ -8,8 +8,8 @@ import test from "node:test";
  * to declare and re-export the class for the binding to resolve.
  */
 
-const wrangler = readFileSync(
-	new URL("../wrangler.jsonc", import.meta.url),
+const cfConfig = readFileSync(
+	new URL("../cloudflare.config.ts", import.meta.url),
 	"utf8",
 );
 const worker = readFileSync(
@@ -17,15 +17,17 @@ const worker = readFileSync(
 	"utf8",
 );
 
-test("wrangler binds the co-editing Durable Object", () => {
-	assert.match(wrangler, /"name":\s*"EMDASH_ROOMS"/);
-	assert.match(wrangler, /"class_name":\s*"EmDashRoom"/);
+test("cloudflare.config.ts binds the co-editing Durable Object", () => {
+	assert.match(
+		cfConfig,
+		/EMDASH_ROOMS:\s*bindings\.durableObject\(\{[^}]*exportName:\s*"EmDashRoom"[^}]*\}\)/s,
+	);
 });
 
-test("wrangler exports the SQLite-backed room class", () => {
+test("cloudflare.config.ts exports the SQLite-backed room class", () => {
 	assert.match(
-		wrangler,
-		/"EmDashRoom":\s*\{\s*"type":\s*"durable-object",\s*"storage":\s*"sqlite"\s*\}/s,
+		cfConfig,
+		/EmDashRoom:\s*exports\.durableObject\(\{\s*storage:\s*"sqlite"\s*\}\)/s,
 	);
 });
 

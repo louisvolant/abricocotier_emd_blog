@@ -3,6 +3,7 @@ dist
 .astro
 .emdash/migrations.json
 .wrangler
+.cloudflare
 uploads
 data.db
 
